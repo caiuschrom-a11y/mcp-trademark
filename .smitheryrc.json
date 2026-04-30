@@ -1,0 +1,16 @@
+{
+  "name": "mcp-trademark",
+  "displayName": "USPTO Trademark Watcher",
+  "description": "Watch USPTO trademark filings for new marks similar to yours. CLI + MCP server in one. Drop-in replacement for the watch service offerings of CompuMark/Corsearch ($50-500/mo) at $19/mark or $149 lifetime self-host.",
+  "tags": ["legal", "trademark", "ip", "uspto", "monitoring", "alerts"],
+  "publisher": "openclaw",
+  "homepage": "https://openclaw.dev/products/trademark",
+  "license": "MIT",
+  "tools": [
+    { "name": "tm_search", "summary": "Search USPTO for marks matching a query" },
+    { "name": "tm_watch_add", "summary": "Add a mark to watch list" },
+    { "name": "tm_watch_list", "summary": "List currently watched marks" },
+    { "name": "tm_watch_scan", "summary": "Run on-demand scan against all watches" },
+    { "name": "tm_alerts", "summary": "List recent alerts" }
+  ]
+}

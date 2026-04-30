@@ -1,0 +1,17 @@
+startCommand:
+  type: stdio
+  configSchema:
+    type: object
+    properties:
+      USPTO_API_KEY:
+        type: string
+        description: "Optional USPTO API key (TSDR public reads work without one)"
+    required: []
+  commandFunction: |-
+    (config) => ({
+      command: "python",
+      args: ["-m", "src.server"],
+      env: {
+        USPTO_API_KEY: config.USPTO_API_KEY ?? ""
+      }
+    })
